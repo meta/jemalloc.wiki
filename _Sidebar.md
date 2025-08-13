@@ -14,6 +14,4 @@
   - [[Tuning|https://github.com/jemalloc/jemalloc/blob/dev/TUNING.md]]
 * Development
   - [[Coding style|Coding-Style]]
-  - [[Testing|Testing]]
-  - [[Code review and integration|Code-review]]
   - [[Release management|Release-management]]
