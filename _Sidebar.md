@@ -14,4 +14,5 @@
   - [[Tuning|https://github.com/jemalloc/jemalloc/blob/dev/TUNING.md]]
 * Development
   - [[Coding style|Coding-Style]]
+  - [[Pull Requests Submission Guide|Pull Requests Submission Guide]]
   - [[Release management|Release-management]]
