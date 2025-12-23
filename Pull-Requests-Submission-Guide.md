@@ -8,7 +8,8 @@ Labels are not exclusive—feel free to use all that apply!
 Label | Purpose
 -- | --
 Bug Fix | Resolves a specific bug, error, or unintended behavior in the codebase.
-Optimization | Improves jemalloc’s efficiency in CPU, memory usage, and observability, or enhances trade-offs between them.
+Optimization | Improves the current implementation so that the same purpose can be served with lower CPU/memory overhead.
+Enhancement/New Feature | Introduces a new feature guarded by compile-time or runtime options.
 Cleanup | Improves code quality, readability, maintainability, or documentation.
 
 ## PR Description Templates
@@ -36,9 +37,19 @@ Describe how you tested the fix (e.g., new/updated tests, manual verification).
 **Background**
 Explain the previous behavior or limitation.
 **Optimization Details**
-Describe the changes made and how they improve efficiency, resource usage, or trade-offs. 
+Describe the changes made and how they improve resource (CPU/memory) usage. 
 **Impact**
-Summarize the expected impact (e.g., performance gains, reduced memory usage, new or changed configuration options, and any changes in default behavior). Data in production or benchmark is required. 
+Summarize the expected impact (e.g., performance gains, reduced memory usage, and under what scenarios behavior is changed). Data in production or benchmark is required. 
+```
+
+### Enhancement (New Feature) PR
+```
+**Background**
+Explain why the new feature or request is needed.
+**Implementation details**
+Explain the new compile-time or runtime options added. Introduce the expected behavior when the new options are on/off.
+**Impact**
+The CPU/memory changes with the new options on and off respectively. Data in production or benchmark is required.
 ```
 
 ### Cleanup PR
